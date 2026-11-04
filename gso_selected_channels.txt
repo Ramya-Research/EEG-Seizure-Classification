@@ -1,0 +1,15 @@
+Selected EEG channels
+=====================
+2: T3-T5
+3: T5-O1
+6: T4-T6
+7: T6-O2
+9: C3-CZ
+11: C4-T4
+12: FP1-F3
+15: P3-O1
+18: C4-P4
+19: P4-O2
+
+Validation macro-F1: 0.9108002885639029
+Fitness: 0.1097397258642922

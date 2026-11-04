@@ -1,0 +1,39 @@
+# EEG datasets and recordings
+data/
+datasets/
+*.npy
+*.npz
+*.edf
+*.pkl
+*.csv
+
+# Generated EEG images
+EEG_Images/
+EEG_Images_GSO/
+rawimage/
+scalogram/
+spectrogram/
+
+# Trained models and checkpoints
+*.pth
+*.pt
+*.h5
+*.ckpt
+
+# Python cache and virtual environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local configuration and secrets
+.env
+.env.*
+*.key
